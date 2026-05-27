@@ -1,0 +1,6 @@
+{
+  "name": "Student AI Calculator",
+  "description": "An interactive, elegant AI-powered student calculator offering scientific expressions, linear/quadratic solvers, matrix math, and real-time offline graphing alongside step-by-step tutoring guidance powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

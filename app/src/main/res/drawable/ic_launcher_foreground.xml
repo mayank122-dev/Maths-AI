@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Floating Elegant Math Symbols in Background (Low Opacity Neon) -->
+    <!-- Plus symbol '+' at top-left (Centered near X=25, Y=25) -->
+    <path
+        android:fillColor="#4D34D399"
+        android:pathData="M 23,25 h 6 v -6 h 2 v 6 h 6 v 2 h -6 v 6 h -2 v -6 h -6 z" />
+
+    <!-- Square-root '√' at bottom-left (Centered near X=24, Y=78) -->
+    <path
+        android:strokeColor="#4D818CF8"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 20,80 l 3,3 l 4,-7 l 5,12 h 6" />
+
+    <!-- Equals '=' at bottom-right (Centered near X=78, Y=78) -->
+    <path
+        android:fillColor="#4D38BDF8"
+        android:pathData="M 76,76 h 12 v 2 H 76 z M 76,81 h 12 v 2 H 76 z" />
+
+    <!-- Center Smart Calculator Shell -->
+    <!-- Rounded rectangle device silhouette: X: 30 to 74 (W:44), Y: 28 to 82 (H:54) -->
+    <path
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M 36,28 h 36 a 8,8 0 0 1 8,8 v 38 a 8,8 0 0 1 -8,8 H 36 a 8,8 0 0 1 -8,-8 V 36 a 8,8 0 0 1 8,-8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="28"
+                android:startY="28"
+                android:endX="80"
+                android:endY="82"
+                android:type="linear">
+                <item android:offset="0" android:color="#4D1F174B" />
+                <item android:offset="1" android:color="#E6100B29" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="28"
+                android:startY="28"
+                android:endX="80"
+                android:endY="82"
+                android:type="linear">
+                <item android:offset="0" android:color="#A5B4FC" />
+                <item android:offset="0.5" android:color="#6366F1" />
+                <item android:offset="1" android:color="#312E81" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Floating LED Calculator Screen Display (Deep Matte Obsidian Fill) -->
+    <path
+        android:fillColor="#FF080419"
+        android:strokeColor="#8038BDF8"
+        android:strokeWidth="1"
+        android:pathData="M 34,34 h 40 v 10 H 34 Z" />
+
+    <!-- Dynamic Neon Cyan Graph Line Layer -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M 38,39 h 18 M 60,39 h 10" />
+
+    <!-- Symmetrical glowing button keypad array matrices (Rounded Rect style) -->
+    <!-- Key row 1 -->
+    <path android:fillColor="#80A5B4FC" android:pathData="M 36,49 h 6 v 4 h -6 z" />
+    <path android:fillColor="#80A5B4FC" android:pathData="M 46,49 h 6 v 4 h -6 z" />
+    <path android:fillColor="#80A5B4FC" android:pathData="M 56,49 h 6 v 4 h -6 z" />
+    <path android:fillColor="#8034D399" android:pathData="M 66,49 h 6 v 4 h -6 z" />
+
+    <!-- Key row 2 -->
+    <path android:fillColor="#80A5B4FC" android:pathData="M 36,57 h 6 v 4 h -6 z" />
+    <path android:fillColor="#80A5B4FC" android:pathData="M 46,57 h 6 v 4 h -6 z" />
+    <path android:fillColor="#80A5B4FC" android:pathData="M 56,57 h 6 v 4 h -6 z" />
+    <path android:fillColor="#8034D399" android:pathData="M 66,57 h 6 v 4 h -6 z" />
+
+    <!-- Key row 3 -->
+    <path android:fillColor="#80A5B4FC" android:pathData="M 36,65 h 6 v 4 h -6 z" />
+    <path android:fillColor="#80A5B4FC" android:pathData="M 46,65 h 6 v 4 h -6 z" />
+    <path android:fillColor="#80A5B4FC" android:pathData="M 56,65 h 6 v 4 h -6 z" />
+    <path android:fillColor="#FBBF24" android:pathData="M 66,65 h 6 v 4 h -6 z" />
+
+    <!-- High-Fidelity Glowing AI Magic Star Sparkle overlapping on Top-Right -->
+    <!-- Centered at X=72, Y=32 -->
+    <path
+        android:pathData="M 72,12 C 72,23 68,32 52,32 C 68,32 72,41 72,52 C 72,41 76,32 92,32 C 76,32 72,23 72,12 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="52"
+                android:startY="32"
+                android:endX="92"
+                android:endY="32"
+                android:type="linear">
+                <item android:offset="0" android:color="#FF34D399" />
+                <item android:offset="0.5" android:color="#FF38BDF8" />
+                <item android:offset="1" android:color="#FFA5B4FC" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Secondary glowing micro-sparkle accent to the right (X=83, Y=48) -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M 83,44 C 83,47 81,49 77,49 C 81,49 83,51 83,54 C 83,51 85,49 89,49 C 85,49 83,47 83,44 Z" />
+
+</vector>
